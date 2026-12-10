@@ -1,0 +1,48 @@
+[project]
+name = "kr-apt-fee-mcp"
+version = "0.1.0"
+description = "MCP server that answers Korean apartment management-fee questions: K-apt 단지별 공용관리비·개별사용료·장기수선충당금, ㎡당 단가, 인근 단지 비교 and the 장기수선충당금 refund a tenant can claim at move-out."
+# Inline readme keeps the wheel build independent of the working directory
+# (MCPize's Docker build failed on a `readme = "README.md"` file reference).
+readme = { text = "Korean apartment fee checker (kr-apt-fee-mcp): K-apt 단지 검색, 공용관리비·개별사용료·장기수선충당금 월별 조회, ㎡당·세대당 단가, 단지 간 비교, and the 장기수선충당금 정산액 a tenant can claim back at move-out. Full documentation: https://github.com/wnsrb003/kr-apt-fee-mcp", content-type = "text/markdown" }
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "nunu" }]
+keywords = ["mcp", "korea", "apartment", "maintenance-fee", "k-apt", "관리비", "장기수선충당금", "x402"]
+dependencies = [
+    "fastmcp>=4.1,<5",
+    "httpx>=0.27",
+]
+
+[project.urls]
+Repository = "https://github.com/wnsrb003/kr-apt-fee-mcp"
+Documentation = "https://mcpize.com/developers/publish-mcp-server"
+
+[project.scripts]
+kr-apt-fee-mcp = "kr_apt_fee_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kr_apt_fee_mcp"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]

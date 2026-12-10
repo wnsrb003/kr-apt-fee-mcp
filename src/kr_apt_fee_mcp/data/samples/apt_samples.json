@@ -1,0 +1,1743 @@
+{
+ "schema_version": 1,
+ "generated_by": "scripts/build_samples.py",
+ "synthetic": true,
+ "disclaimer": "합성 예시 데이터입니다. 실제 K-apt 공표값이 아니며, 공공데이터포털 K-apt API 활용신청이 승인되면 같은 도구가 실데이터를 반환합니다. / Synthetic sample data, not K-apt published values.",
+ "months": [
+  "202601",
+  "202602",
+  "202603",
+  "202604",
+  "202605",
+  "202606",
+  "202607",
+  "202608",
+  "202609",
+  "202610"
+ ],
+ "complexes": [
+  {
+   "kapt_code": "S10001",
+   "kapt_name": "샘플 래미안대치(예시)",
+   "aliases": [
+    "래미안",
+    "래미안대치팰리스",
+    "대치"
+   ],
+   "address": "서울특별시 강남구 대치동 000(예시)",
+   "road_address": "서울특별시 강남구 영동대로 000(예시)",
+   "bjd_code": "1168010600",
+   "sido": "서울특별시",
+   "sigungu": "강남구",
+   "dong": "대치동",
+   "households": 1598,
+   "dong_count": 14,
+   "approval_date": "20150831",
+   "management_type": "위탁관리",
+   "heating_type": "지역난방",
+   "billed_area_m2": 180864.0,
+   "exclusive_area_m2": 141300.0,
+   "total_floor_area_m2": 351200.0,
+   "elevator_count": 42,
+   "parking_underground": 2100,
+   "months": {
+    "202601": {
+     "common": {
+      "labor": 135444900,
+      "guard": 62200700,
+      "cleaning": 31505300,
+      "elevator": 13949600,
+      "disinfection": 3690400,
+      "tax": 34890000,
+      "office": 18741600,
+      "vehicle": 3046400,
+      "other": 6717300,
+      "clothing": 631300
+     },
+     "individual": {
+      "heating": 139348796,
+      "hot_water": 19182392,
+      "water": 14255758,
+      "electricity": 28771990
+     },
+     "repair": {
+      "monthly_levy": 21341000,
+      "monthly_spent": 14050600,
+      "balance": 681287300,
+      "rate_percent": 2.39
+     }
+    },
+    "202602": {
+     "common": {
+      "labor": 134211800,
+      "guard": 59282600,
+      "cleaning": 30670100,
+      "elevator": 13598900,
+      "disinfection": 3616600,
+      "tax": 33244200,
+      "office": 18220600,
+      "vehicle": 2969400,
+      "other": 6527700,
+      "clothing": 614400
+     },
+     "individual": {
+      "heating": 131266112,
+      "hot_water": 18357824,
+      "water": 13739604,
+      "electricity": 28230268
+     },
+     "repair": {
+      "monthly_levy": 21129950,
+      "monthly_spent": 8151860,
+      "balance": 887971200,
+      "rate_percent": 2.28
+     }
+    },
+    "202603": {
+     "common": {
+      "labor": 134420000,
+      "guard": 60303600,
+      "cleaning": 29826200,
+      "elevator": 14017600,
+      "disinfection": 3684300,
+      "tax": 32974300,
+      "office": 18002100,
+      "vehicle": 3039300,
+      "other": 6625800,
+      "clothing": 597900
+     },
+     "individual": {
+      "heating": 101890078,
+      "hot_water": 17100198,
+      "water": 13312938,
+      "electricity": 28893438
+     },
+     "repair": {
+      "monthly_levy": 21295500,
+      "monthly_spent": 17690150,
+      "balance": 879195000,
+      "rate_percent": 2.34
+     }
+    },
+    "202604": {
+     "common": {
+      "labor": 135398600,
+      "guard": 60823500,
+      "cleaning": 29764400,
+      "elevator": 13789900,
+      "disinfection": 3640900,
+      "tax": 33888800,
+      "office": 17917600,
+      "vehicle": 2992400,
+      "other": 6462800,
+      "clothing": 624400
+     },
+     "individual": {
+      "heating": 56853644,
+      "hot_water": 14910938,
+      "water": 12894262,
+      "electricity": 28537084
+     },
+     "repair": {
+      "monthly_levy": 21405330,
+      "monthly_spent": 8829850,
+      "balance": 719721800,
+      "rate_percent": 2.41
+     }
+    },
+    "202605": {
+     "common": {
+      "labor": 130801300,
+      "guard": 59048500,
+      "cleaning": 31098200,
+      "elevator": 14034000,
+      "disinfection": 3697100,
+      "tax": 33161600,
+      "office": 18561900,
+      "vehicle": 3013300,
+      "other": 6315300,
+      "clothing": 610400
+     },
+     "individual": {
+      "heating": 26378186,
+      "hot_water": 13367270,
+      "water": 12344550,
+      "electricity": 29342476
+     },
+     "repair": {
+      "monthly_levy": 21323660,
+      "monthly_spent": 5991350,
+      "balance": 705438800,
+      "rate_percent": 2.46
+     }
+    },
+    "202606": {
+     "common": {
+      "labor": 132553300,
+      "guard": 61599600,
+      "cleaning": 30011500,
+      "elevator": 13962500,
+      "disinfection": 3605300,
+      "tax": 33765600,
+      "office": 18500000,
+      "vehicle": 3059400,
+      "other": 6184200,
+      "clothing": 603600
+     },
+     "individual": {
+      "heating": 15749888,
+      "hot_water": 12822352,
+      "water": 12069694,
+      "electricity": 27897884
+     },
+     "repair": {
+      "monthly_levy": 21045100,
+      "monthly_spent": 8262120,
+      "balance": 739178400,
+      "rate_percent": 2.39
+     }
+    },
+    "202607": {
+     "common": {
+      "labor": 132867000,
+      "guard": 63514700,
+      "cleaning": 30718500,
+      "elevator": 14174900,
+      "disinfection": 3730900,
+      "tax": 33410200,
+      "office": 18187900,
+      "vehicle": 3125900,
+      "other": 6699100,
+      "clothing": 608200
+     },
+     "individual": {
+      "heating": 13554236,
+      "hot_water": 12518732,
+      "water": 12467596,
+      "electricity": 36159544
+     },
+     "repair": {
+      "monthly_levy": 21353350,
+      "monthly_spent": 6571760,
+      "balance": 911661900,
+      "rate_percent": 2.48
+     }
+    },
+    "202608": {
+     "common": {
+      "labor": 136694500,
+      "guard": 61398400,
+      "cleaning": 31051100,
+      "elevator": 13785700,
+      "disinfection": 3675300,
+      "tax": 35051300,
+      "office": 18822300,
+      "vehicle": 3136800,
+      "other": 6653000,
+      "clothing": 637400
+     },
+     "individual": {
+      "heating": 13595784,
+      "hot_water": 12750442,
+      "water": 12638582,
+      "electricity": 35269458
+     },
+     "repair": {
+      "monthly_levy": 21035730,
+      "monthly_spent": 7717490,
+      "balance": 873159400,
+      "rate_percent": 2.52
+     }
+    },
+    "202609": {
+     "common": {
+      "labor": 135667300,
+      "guard": 61460200,
+      "cleaning": 29445100,
+      "elevator": 13895700,
+      "disinfection": 3715600,
+      "tax": 33078400,
+      "office": 17810500,
+      "vehicle": 2946600,
+      "other": 6200300,
+      "clothing": 590300
+     },
+     "individual": {
+      "heating": 15391936,
+      "hot_water": 13066846,
+      "water": 12581054,
+      "electricity": 28872664
+     },
+     "repair": {
+      "monthly_levy": 21350710,
+      "monthly_spent": 12452890,
+      "balance": 733593100,
+      "rate_percent": 2.49
+     }
+    },
+    "202610": {
+     "common": {
+      "labor": 135559000,
+      "guard": 61398300,
+      "cleaning": 31694900,
+      "elevator": 13998900,
+      "disinfection": 3616700,
+      "tax": 33359200,
+      "office": 18347500,
+      "vehicle": 3026100,
+      "other": 6670000,
+      "clothing": 631600
+     },
+     "individual": {
+      "heating": 31184970,
+      "hot_water": 13383250,
+      "water": 12686522,
+      "electricity": 27682154
+     },
+     "repair": {
+      "monthly_levy": 21249500,
+      "monthly_spent": 6935680,
+      "balance": 691470100,
+      "rate_percent": 2.34
+     }
+    }
+   }
+  },
+  {
+   "kapt_code": "S10002",
+   "kapt_name": "샘플 은마(예시)",
+   "aliases": [
+    "은마",
+    "은마아파트",
+    "대치동은마"
+   ],
+   "address": "서울특별시 강남구 대치동 000(예시)",
+   "road_address": "서울특별시 강남구 삼성로 000(예시)",
+   "bjd_code": "1168010600",
+   "sido": "서울특별시",
+   "sigungu": "강남구",
+   "dong": "대치동",
+   "households": 4424,
+   "dong_count": 28,
+   "approval_date": "19790630",
+   "management_type": "위탁관리",
+   "heating_type": "개별난방",
+   "billed_area_m2": 422400.0,
+   "exclusive_area_m2": 330000.0,
+   "total_floor_area_m2": 402500.0,
+   "elevator_count": 56,
+   "parking_underground": 1200,
+   "months": {
+    "202601": {
+     "common": {
+      "labor": 246589300,
+      "guard": 113381000,
+      "cleaning": 57069300,
+      "elevator": 25696100,
+      "disinfection": 7021700,
+      "tax": 62059400,
+      "office": 34657500,
+      "vehicle": 5639600,
+      "other": 11849800,
+      "clothing": 1164500
+     },
+     "individual": {
+      "heating": 111781208,
+      "hot_water": 30198224,
+      "water": 44182488,
+      "electricity": 111736968
+     },
+     "repair": {
+      "monthly_levy": 31446010,
+      "monthly_spent": 25216670,
+      "balance": 918324900,
+      "rate_percent": 1.66
+     }
+    },
+    "202602": {
+     "common": {
+      "labor": 260404700,
+      "guard": 113057300,
+      "cleaning": 57270700,
+      "elevator": 26636400,
+      "disinfection": 7068500,
+      "tax": 65609500,
+      "office": 34114600,
+      "vehicle": 5859200,
+      "other": 11954900,
+      "clothing": 1161300
+     },
+     "individual": {
+      "heating": 105959224,
+      "hot_water": 29176280,
+      "water": 43629488,
+      "electricity": 118802096
+     },
+     "repair": {
+      "monthly_levy": 31168330,
+      "monthly_spent": 13480110,
+      "balance": 1187641100,
+      "rate_percent": 1.71
+     }
+    },
+    "202603": {
+     "common": {
+      "labor": 260136800,
+      "guard": 114461000,
+      "cleaning": 59197800,
+      "elevator": 26136300,
+      "disinfection": 7111100,
+      "tax": 62394200,
+      "office": 34580800,
+      "vehicle": 5642800,
+      "other": 12545000,
+      "clothing": 1171100
+     },
+     "individual": {
+      "heating": 79680664,
+      "hot_water": 25937912,
+      "water": 41793528,
+      "electricity": 114187864
+     },
+     "repair": {
+      "monthly_levy": 31452280,
+      "monthly_spent": 16248850,
+      "balance": 1263251700,
+      "rate_percent": 1.69
+     }
+    },
+    "202604": {
+     "common": {
+      "labor": 259561600,
+      "guard": 118154500,
+      "cleaning": 59351500,
+      "elevator": 25710700,
+      "disinfection": 6944600,
+      "tax": 64304300,
+      "office": 35595900,
+      "vehicle": 5965600,
+      "other": 12620000,
+      "clothing": 1154200
+     },
+     "individual": {
+      "heating": 45067288,
+      "hot_water": 23451624,
+      "water": 40820248,
+      "electricity": 119156016
+     },
+     "repair": {
+      "monthly_levy": 31074030,
+      "monthly_spent": 22982620,
+      "balance": 1128621600,
+      "rate_percent": 1.78
+     }
+    },
+    "202605": {
+     "common": {
+      "labor": 262694600,
+      "guard": 115547000,
+      "cleaning": 57731200,
+      "elevator": 26226800,
+      "disinfection": 6852700,
+      "tax": 63229900,
+      "office": 34276900,
+      "vehicle": 5817700,
+      "other": 12487100,
+      "clothing": 1190400
+     },
+     "individual": {
+      "heating": 20491968,
+      "hot_water": 20713168,
+      "water": 39931024,
+      "electricity": 117271392
+     },
+     "repair": {
+      "monthly_levy": 31260280,
+      "monthly_spent": 21602670,
+      "balance": 1222273900,
+      "rate_percent": 1.73
+     }
+    },
+    "202606": {
+     "common": {
+      "labor": 241583000,
+      "guard": 116057200,
+      "cleaning": 56742400,
+      "elevator": 25263600,
+      "disinfection": 6835400,
+      "tax": 62777000,
+      "office": 34590900,
+      "vehicle": 5504800,
+      "other": 11602000,
+      "clothing": 1158300
+     },
+     "individual": {
+      "heating": 12528768,
+      "hot_water": 20018600,
+      "water": 38493224,
+      "electricity": 112387296
+     },
+     "repair": {
+      "monthly_levy": 31596960,
+      "monthly_spent": 7313290,
+      "balance": 1299745500,
+      "rate_percent": 1.63
+     }
+    },
+    "202607": {
+     "common": {
+      "labor": 248669500,
+      "guard": 111685900,
+      "cleaning": 54805700,
+      "elevator": 24709300,
+      "disinfection": 6915700,
+      "tax": 62520700,
+      "office": 34521500,
+      "vehicle": 5797000,
+      "other": 11913500,
+      "clothing": 1110900
+     },
+     "individual": {
+      "heating": 10201744,
+      "hot_water": 20173440,
+      "water": 38993136,
+      "electricity": 144748856
+     },
+     "repair": {
+      "monthly_levy": 31100720,
+      "monthly_spent": 23993140,
+      "balance": 1249623400,
+      "rate_percent": 1.72
+     }
+    },
+    "202608": {
+     "common": {
+      "labor": 256706200,
+      "guard": 115343600,
+      "cleaning": 58936500,
+      "elevator": 25616100,
+      "disinfection": 6724600,
+      "tax": 63723100,
+      "office": 34695100,
+      "vehicle": 5940100,
+      "other": 12206800,
+      "clothing": 1153100
+     },
+     "individual": {
+      "heating": 10710504,
+      "hot_water": 20261920,
+      "water": 39086040,
+      "electricity": 142121000
+     },
+     "repair": {
+      "monthly_levy": 31634120,
+      "monthly_spent": 12685250,
+      "balance": 1217325900,
+      "rate_percent": 1.7
+     }
+    },
+    "202609": {
+     "common": {
+      "labor": 259655300,
+      "guard": 118169900,
+      "cleaning": 56911600,
+      "elevator": 26876400,
+      "disinfection": 7084100,
+      "tax": 64482400,
+      "office": 34212200,
+      "vehicle": 5703700,
+      "other": 12336500,
+      "clothing": 1176900
+     },
+     "individual": {
+      "heating": 12480104,
+      "hot_water": 19447904,
+      "water": 38696728,
+      "electricity": 118399512
+     },
+     "repair": {
+      "monthly_levy": 31432910,
+      "monthly_spent": 26372050,
+      "balance": 1114608200,
+      "rate_percent": 1.68
+     }
+    },
+    "202610": {
+     "common": {
+      "labor": 260261000,
+      "guard": 114774000,
+      "cleaning": 58488900,
+      "elevator": 25491100,
+      "disinfection": 6966200,
+      "tax": 64872200,
+      "office": 34983100,
+      "vehicle": 5936500,
+      "other": 11897700,
+      "clothing": 1191400
+     },
+     "individual": {
+      "heating": 25539752,
+      "hot_water": 20965336,
+      "water": 39961992,
+      "electricity": 110644240
+     },
+     "repair": {
+      "monthly_levy": 31400490,
+      "monthly_spent": 9678120,
+      "balance": 1367118000,
+      "rate_percent": 1.68
+     }
+    }
+   }
+  },
+  {
+   "kapt_code": "S10003",
+   "kapt_name": "샘플 성복역롯데캐슬(예시)",
+   "aliases": [
+    "성복역롯데캐슬",
+    "성복역",
+    "롯데캐슬",
+    "수지"
+   ],
+   "address": "경기도 용인시 수지구 성복동 000(예시)",
+   "road_address": "경기도 용인시 수지구 수지로 000(예시)",
+   "bjd_code": "4146510300",
+   "sido": "경기도",
+   "sigungu": "용인시 수지구",
+   "dong": "성복동",
+   "households": 1490,
+   "dong_count": 12,
+   "approval_date": "20131014",
+   "management_type": "위탁관리",
+   "heating_type": "지역난방",
+   "billed_area_m2": 143872.0,
+   "exclusive_area_m2": 112400.0,
+   "total_floor_area_m2": 265000.0,
+   "elevator_count": 30,
+   "parking_underground": 2050,
+   "months": {
+    "202601": {
+     "common": {
+      "labor": 96696100,
+      "guard": 43406200,
+      "cleaning": 22752900,
+      "elevator": 10120200,
+      "disinfection": 2739900,
+      "tax": 24664900,
+      "office": 13436200,
+      "vehicle": 2262000,
+      "other": 4553100,
+      "clothing": 441200
+     },
+     "individual": {
+      "heating": 133122560,
+      "hot_water": 18093070,
+      "water": 13225240,
+      "electricity": 27503910
+     },
+     "repair": {
+      "monthly_levy": 14552020,
+      "monthly_spent": 3910260,
+      "balance": 508373200,
+      "rate_percent": 2.16
+     }
+    },
+    "202602": {
+     "common": {
+      "labor": 97113600,
+      "guard": 44317500,
+      "cleaning": 22488300,
+      "elevator": 9825600,
+      "disinfection": 2754300,
+      "tax": 24710200,
+      "office": 13608300,
+      "vehicle": 2259000,
+      "other": 4578300,
+      "clothing": 444400
+     },
+     "individual": {
+      "heating": 129482490,
+      "hot_water": 17868080,
+      "water": 13366790,
+      "electricity": 27010720
+     },
+     "repair": {
+      "monthly_levy": 14535730,
+      "monthly_spent": 3953350,
+      "balance": 409841600,
+      "rate_percent": 2.05
+     }
+    },
+    "202603": {
+     "common": {
+      "labor": 96969700,
+      "guard": 44573700,
+      "cleaning": 22493700,
+      "elevator": 10081700,
+      "disinfection": 2658300,
+      "tax": 25037000,
+      "office": 13498000,
+      "vehicle": 2218600,
+      "other": 4606900,
+      "clothing": 438900
+     },
+     "individual": {
+      "heating": 90085400,
+      "hot_water": 16285700,
+      "water": 12562190,
+      "electricity": 27164190
+     },
+     "repair": {
+      "monthly_levy": 14523650,
+      "monthly_spent": 6488240,
+      "balance": 601772800,
+      "rate_percent": 2.01
+     }
+    },
+    "202604": {
+     "common": {
+      "labor": 103132400,
+      "guard": 47014300,
+      "cleaning": 22533400,
+      "elevator": 10480500,
+      "disinfection": 2793600,
+      "tax": 25824200,
+      "office": 13476900,
+      "vehicle": 2352200,
+      "other": 4703000,
+      "clothing": 446600
+     },
+     "individual": {
+      "heating": 53443320,
+      "hot_water": 14022390,
+      "water": 12100290,
+      "electricity": 27211870
+     },
+     "repair": {
+      "monthly_levy": 14669880,
+      "monthly_spent": 13200520,
+      "balance": 459776600,
+      "rate_percent": 2.1
+     }
+    },
+    "202605": {
+     "common": {
+      "labor": 97412600,
+      "guard": 43897400,
+      "cleaning": 21687600,
+      "elevator": 9918400,
+      "disinfection": 2700700,
+      "tax": 24889200,
+      "office": 13563500,
+      "vehicle": 2194100,
+      "other": 4603300,
+      "clothing": 445600
+     },
+     "individual": {
+      "heating": 25459630,
+      "hot_water": 12432560,
+      "water": 11501310,
+      "electricity": 26398330
+     },
+     "repair": {
+      "monthly_levy": 14737130,
+      "monthly_spent": 3243850,
+      "balance": 584358800,
+      "rate_percent": 2.07
+     }
+    },
+    "202606": {
+     "common": {
+      "labor": 101225300,
+      "guard": 45274100,
+      "cleaning": 22838000,
+      "elevator": 10163000,
+      "disinfection": 2629500,
+      "tax": 24530000,
+      "office": 13835200,
+      "vehicle": 2270700,
+      "other": 4771000,
+      "clothing": 439200
+     },
+     "individual": {
+      "heating": 14692890,
+      "hot_water": 11900630,
+      "water": 11203310,
+      "electricity": 27533710
+     },
+     "repair": {
+      "monthly_levy": 14556680,
+      "monthly_spent": 8517950,
+      "balance": 483194100,
+      "rate_percent": 2.09
+     }
+    },
+    "202607": {
+     "common": {
+      "labor": 100697800,
+      "guard": 46258200,
+      "cleaning": 22296400,
+      "elevator": 9908100,
+      "disinfection": 2669800,
+      "tax": 24310100,
+      "office": 13319000,
+      "vehicle": 2303000,
+      "other": 4715300,
+      "clothing": 446800
+     },
+     "individual": {
+      "heating": 12218000,
+      "hot_water": 11975130,
+      "water": 11726300,
+      "electricity": 34825770
+     },
+     "repair": {
+      "monthly_levy": 14642180,
+      "monthly_spent": 11481220,
+      "balance": 532516800,
+      "rate_percent": 2.07
+     }
+    },
+    "202608": {
+     "common": {
+      "labor": 96526700,
+      "guard": 44506100,
+      "cleaning": 21980400,
+      "elevator": 10131800,
+      "disinfection": 2661300,
+      "tax": 24706500,
+      "office": 13336100,
+      "vehicle": 2251100,
+      "other": 4754500,
+      "clothing": 449900
+     },
+     "individual": {
+      "heating": 12979390,
+      "hot_water": 11808250,
+      "water": 11215230,
+      "electricity": 33332790
+     },
+     "repair": {
+      "monthly_levy": 14495970,
+      "monthly_spent": 6654040,
+      "balance": 615931300,
+      "rate_percent": 2.03
+     }
+    },
+    "202609": {
+     "common": {
+      "labor": 102719400,
+      "guard": 45906500,
+      "cleaning": 23064100,
+      "elevator": 10030000,
+      "disinfection": 2740200,
+      "tax": 25191000,
+      "office": 13618700,
+      "vehicle": 2336900,
+      "other": 4666200,
+      "clothing": 461000
+     },
+     "individual": {
+      "heating": 14761430,
+      "hot_water": 12398290,
+      "water": 11210760,
+      "electricity": 26049670
+     },
+     "repair": {
+      "monthly_levy": 14643570,
+      "monthly_spent": 5756510,
+      "balance": 531319300,
+      "rate_percent": 2.12
+     }
+    },
+    "202610": {
+     "common": {
+      "labor": 98667400,
+      "guard": 46050900,
+      "cleaning": 21855000,
+      "elevator": 10412000,
+      "disinfection": 2660500,
+      "tax": 24089600,
+      "office": 13733100,
+      "vehicle": 2234300,
+      "other": 4776100,
+      "clothing": 446500
+     },
+     "individual": {
+      "heating": 29282970,
+      "hot_water": 13153720,
+      "water": 11508760,
+      "electricity": 26140560
+     },
+     "repair": {
+      "monthly_levy": 14601220,
+      "monthly_spent": 6950880,
+      "balance": 617388200,
+      "rate_percent": 2.06
+     }
+    }
+   }
+  },
+  {
+   "kapt_code": "S10004",
+   "kapt_name": "샘플 목동신시가지7(예시)",
+   "aliases": [
+    "목동신시가지",
+    "목동7단지",
+    "목동"
+   ],
+   "address": "서울특별시 양천구 목동 000(예시)",
+   "road_address": "서울특별시 양천구 목동서로 000(예시)",
+   "bjd_code": "1147010500",
+   "sido": "서울특별시",
+   "sigungu": "양천구",
+   "dong": "목동",
+   "households": 2430,
+   "dong_count": 24,
+   "approval_date": "19861031",
+   "management_type": "위탁관리",
+   "heating_type": "중앙난방",
+   "billed_area_m2": 224000.0,
+   "exclusive_area_m2": 175000.0,
+   "total_floor_area_m2": 312000.0,
+   "elevator_count": 48,
+   "parking_underground": 900,
+   "months": {
+    "202601": {
+     "common": {
+      "labor": 136963300,
+      "guard": 63159900,
+      "cleaning": 31476000,
+      "elevator": 14428800,
+      "disinfection": 3868500,
+      "tax": 34880600,
+      "office": 18488000,
+      "vehicle": 3123800,
+      "other": 6506400,
+      "clothing": 641400
+     },
+     "individual": {
+      "heating": 180874620,
+      "hot_water": 25092180,
+      "water": 23629320,
+      "electricity": 47054520
+     },
+     "repair": {
+      "monthly_levy": 15811250,
+      "monthly_spent": 12849900,
+      "balance": 495863300,
+      "rate_percent": 1.67
+     }
+    },
+    "202602": {
+     "common": {
+      "labor": 139614400,
+      "guard": 60817000,
+      "cleaning": 30302300,
+      "elevator": 14320500,
+      "disinfection": 3813200,
+      "tax": 34167000,
+      "office": 18551300,
+      "vehicle": 3070900,
+      "other": 6364900,
+      "clothing": 612800
+     },
+     "individual": {
+      "heating": 170887320,
+      "hot_water": 24688800,
+      "water": 24732540,
+      "electricity": 46726470
+     },
+     "repair": {
+      "monthly_levy": 15612060,
+      "monthly_spent": 13692260,
+      "balance": 627710300,
+      "rate_percent": 1.67
+     }
+    },
+    "202603": {
+     "common": {
+      "labor": 139373200,
+      "guard": 61129300,
+      "cleaning": 30740100,
+      "elevator": 14467600,
+      "disinfection": 3681800,
+      "tax": 33791600,
+      "office": 19336100,
+      "vehicle": 3226700,
+      "other": 6585600,
+      "clothing": 641000
+     },
+     "individual": {
+      "heating": 125196030,
+      "hot_water": 22992660,
+      "water": 23602590,
+      "electricity": 48347280
+     },
+     "repair": {
+      "monthly_levy": 15606200,
+      "monthly_spent": 8150690,
+      "balance": 604934900,
+      "rate_percent": 1.65
+     }
+    },
+    "202604": {
+     "common": {
+      "labor": 140162500,
+      "guard": 63034400,
+      "cleaning": 31705700,
+      "elevator": 14483000,
+      "disinfection": 3799800,
+      "tax": 34133300,
+      "office": 18857400,
+      "vehicle": 3229700,
+      "other": 6607700,
+      "clothing": 624000
+     },
+     "individual": {
+      "heating": 78192540,
+      "hot_water": 19836090,
+      "water": 22246650,
+      "electricity": 48417750
+     },
+     "repair": {
+      "monthly_levy": 15650850,
+      "monthly_spent": 13791970,
+      "balance": 496122200,
+      "rate_percent": 1.53
+     }
+    },
+    "202605": {
+     "common": {
+      "labor": 135821300,
+      "guard": 61924400,
+      "cleaning": 30780800,
+      "elevator": 14611300,
+      "disinfection": 3687200,
+      "tax": 35111800,
+      "office": 19142600,
+      "vehicle": 3140500,
+      "other": 6786200,
+      "clothing": 615300
+     },
+     "individual": {
+      "heating": 33599610,
+      "hot_water": 18399960,
+      "water": 21272220,
+      "electricity": 49727520
+     },
+     "repair": {
+      "monthly_levy": 15631600,
+      "monthly_spent": 11482840,
+      "balance": 606918100,
+      "rate_percent": 1.56
+     }
+    },
+    "202606": {
+     "common": {
+      "labor": 134988800,
+      "guard": 63399200,
+      "cleaning": 30774300,
+      "elevator": 13737800,
+      "disinfection": 3832600,
+      "tax": 34619700,
+      "office": 19238400,
+      "vehicle": 3118500,
+      "other": 6376200,
+      "clothing": 618200
+     },
+     "individual": {
+      "heating": 20987910,
+      "hot_water": 17469270,
+      "water": 21546810,
+      "electricity": 50434650
+     },
+     "repair": {
+      "monthly_levy": 15724250,
+      "monthly_spent": 12910140,
+      "balance": 612631100,
+      "rate_percent": 1.66
+     }
+    },
+    "202607": {
+     "common": {
+      "labor": 139040600,
+      "guard": 66092600,
+      "cleaning": 31804300,
+      "elevator": 14760700,
+      "disinfection": 3941900,
+      "tax": 35438600,
+      "office": 19073600,
+      "vehicle": 3144400,
+      "other": 6658000,
+      "clothing": 636800
+     },
+     "individual": {
+      "heating": 16822890,
+      "hot_water": 17204400,
+      "water": 21106980,
+      "electricity": 60421950
+     },
+     "repair": {
+      "monthly_levy": 15631760,
+      "monthly_spent": 7211980,
+      "balance": 653155500,
+      "rate_percent": 1.55
+     }
+    },
+    "202608": {
+     "common": {
+      "labor": 139957100,
+      "guard": 63201200,
+      "cleaning": 32887700,
+      "elevator": 14816900,
+      "disinfection": 3779300,
+      "tax": 36182300,
+      "office": 19235900,
+      "vehicle": 3184400,
+      "other": 6576400,
+      "clothing": 636400
+     },
+     "individual": {
+      "heating": 18181260,
+      "hot_water": 17700120,
+      "water": 20893140,
+      "electricity": 59449950
+     },
+     "repair": {
+      "monthly_levy": 15695010,
+      "monthly_spent": 13169980,
+      "balance": 479665000,
+      "rate_percent": 1.62
+     }
+    },
+    "202609": {
+     "common": {
+      "labor": 142368700,
+      "guard": 62808500,
+      "cleaning": 33210400,
+      "elevator": 14594300,
+      "disinfection": 3810300,
+      "tax": 35506200,
+      "office": 19150100,
+      "vehicle": 3217400,
+      "other": 6678400,
+      "clothing": 655800
+     },
+     "individual": {
+      "heating": 19665990,
+      "hot_water": 17180100,
+      "water": 20834820,
+      "electricity": 46690020
+     },
+     "repair": {
+      "monthly_levy": 15617580,
+      "monthly_spent": 6924650,
+      "balance": 642375100,
+      "rate_percent": 1.55
+     }
+    },
+    "202610": {
+     "common": {
+      "labor": 135473400,
+      "guard": 63009500,
+      "cleaning": 30678200,
+      "elevator": 14577600,
+      "disinfection": 3692900,
+      "tax": 34981300,
+      "office": 19250100,
+      "vehicle": 3089500,
+      "other": 6803100,
+      "clothing": 634600
+     },
+     "individual": {
+      "heating": 40391460,
+      "hot_water": 19082790,
+      "water": 22093560,
+      "electricity": 50488110
+     },
+     "repair": {
+      "monthly_levy": 15861670,
+      "monthly_spent": 13259430,
+      "balance": 470419100,
+      "rate_percent": 1.57
+     }
+    }
+   }
+  },
+  {
+   "kapt_code": "S10005",
+   "kapt_name": "샘플 해운대엘시티(예시)",
+   "aliases": [
+    "엘시티",
+    "해운대",
+    "해운대엘시티"
+   ],
+   "address": "부산광역시 해운대구 우동 000(예시)",
+   "road_address": "부산광역시 해운대구 달맞이길 000(예시)",
+   "bjd_code": "2635010600",
+   "sido": "부산광역시",
+   "sigungu": "해운대구",
+   "dong": "우동",
+   "households": 1300,
+   "dong_count": 3,
+   "approval_date": "20191001",
+   "management_type": "위탁관리",
+   "heating_type": "지역난방",
+   "billed_area_m2": 122880.0,
+   "exclusive_area_m2": 96000.0,
+   "total_floor_area_m2": 610000.0,
+   "elevator_count": 18,
+   "parking_underground": 2400,
+   "months": {
+    "202601": {
+     "common": {
+      "labor": 113264600,
+      "guard": 53165800,
+      "cleaning": 25580400,
+      "elevator": 12016800,
+      "disinfection": 3153300,
+      "tax": 28242700,
+      "office": 15643900,
+      "vehicle": 2622400,
+      "other": 5302000,
+      "clothing": 507800
+     },
+     "individual": {
+      "heating": 117540800,
+      "hot_water": 15769000,
+      "water": 11593400,
+      "electricity": 23432500
+     },
+     "repair": {
+      "monthly_levy": 22894490,
+      "monthly_spent": 5636610,
+      "balance": 679766000,
+      "rate_percent": 3.05
+     }
+    },
+    "202602": {
+     "common": {
+      "labor": 120987800,
+      "guard": 54410400,
+      "cleaning": 26017600,
+      "elevator": 12366600,
+      "disinfection": 3151800,
+      "tax": 28861800,
+      "office": 16162700,
+      "vehicle": 2642200,
+      "other": 5744400,
+      "clothing": 538000
+     },
+     "individual": {
+      "heating": 106710500,
+      "hot_water": 14922700,
+      "water": 11541400,
+      "electricity": 22565400
+     },
+     "repair": {
+      "monthly_levy": 22949640,
+      "monthly_spent": 18535700,
+      "balance": 718841200,
+      "rate_percent": 3.26
+     }
+    },
+    "202603": {
+     "common": {
+      "labor": 113221900,
+      "guard": 51548400,
+      "cleaning": 26563800,
+      "elevator": 11742600,
+      "disinfection": 3198700,
+      "tax": 28220100,
+      "office": 15522900,
+      "vehicle": 2568100,
+      "other": 5465300,
+      "clothing": 528400
+     },
+     "individual": {
+      "heating": 80902900,
+      "hot_water": 13919100,
+      "water": 11169600,
+      "electricity": 23468900
+     },
+     "repair": {
+      "monthly_levy": 22965980,
+      "monthly_spent": 10419940,
+      "balance": 676338300,
+      "rate_percent": 3.04
+     }
+    },
+    "202604": {
+     "common": {
+      "labor": 116502400,
+      "guard": 52751600,
+      "cleaning": 25858600,
+      "elevator": 11613300,
+      "disinfection": 3194300,
+      "tax": 29006500,
+      "office": 16013500,
+      "vehicle": 2558900,
+      "other": 5651600,
+      "clothing": 529100
+     },
+     "individual": {
+      "heating": 46412600,
+      "hot_water": 12307100,
+      "water": 10401300,
+      "electricity": 24042200
+     },
+     "repair": {
+      "monthly_levy": 23236440,
+      "monthly_spent": 17496520,
+      "balance": 913959900,
+      "rate_percent": 3.19
+     }
+    },
+    "202605": {
+     "common": {
+      "labor": 114271400,
+      "guard": 52112500,
+      "cleaning": 26068900,
+      "elevator": 11790000,
+      "disinfection": 3257900,
+      "tax": 28630600,
+      "office": 15786300,
+      "vehicle": 2629000,
+      "other": 5565100,
+      "clothing": 520400
+     },
+     "individual": {
+      "heating": 22036300,
+      "hot_water": 10868000,
+      "water": 10042500,
+      "electricity": 23583300
+     },
+     "repair": {
+      "monthly_levy": 23009740,
+      "monthly_spent": 18815050,
+      "balance": 769964500,
+      "rate_percent": 3.12
+     }
+    },
+    "202606": {
+     "common": {
+      "labor": 112385800,
+      "guard": 51153100,
+      "cleaning": 26121600,
+      "elevator": 11853700,
+      "disinfection": 3159900,
+      "tax": 29064600,
+      "office": 15916500,
+      "vehicle": 2566900,
+      "other": 5491900,
+      "clothing": 512200
+     },
+     "individual": {
+      "heating": 12464400,
+      "hot_water": 10362300,
+      "water": 10238800,
+      "electricity": 24209900
+     },
+     "repair": {
+      "monthly_levy": 23004130,
+      "monthly_spent": 9936170,
+      "balance": 840824500,
+      "rate_percent": 3.32
+     }
+    },
+    "202607": {
+     "common": {
+      "labor": 118644400,
+      "guard": 53084800,
+      "cleaning": 26873900,
+      "elevator": 11783300,
+      "disinfection": 3254100,
+      "tax": 29926900,
+      "office": 16308300,
+      "vehicle": 2681000,
+      "other": 5822700,
+      "clothing": 546900
+     },
+     "individual": {
+      "heating": 10494900,
+      "hot_water": 10506600,
+      "water": 10154300,
+      "electricity": 28241200
+     },
+     "repair": {
+      "monthly_levy": 23193830,
+      "monthly_spent": 10234650,
+      "balance": 1007727400,
+      "rate_percent": 3.25
+     }
+    },
+    "202608": {
+     "common": {
+      "labor": 118750900,
+      "guard": 51522900,
+      "cleaning": 26677600,
+      "elevator": 11918700,
+      "disinfection": 3263600,
+      "tax": 28768600,
+      "office": 16334200,
+      "vehicle": 2643500,
+      "other": 5403900,
+      "clothing": 519100
+     },
+     "individual": {
+      "heating": 10858900,
+      "hot_water": 10524800,
+      "water": 9833200,
+      "electricity": 29355300
+     },
+     "repair": {
+      "monthly_levy": 23063220,
+      "monthly_spent": 8474770,
+      "balance": 781828700,
+      "rate_percent": 3.3
+     }
+    },
+    "202609": {
+     "common": {
+      "labor": 113002800,
+      "guard": 50462200,
+      "cleaning": 25324200,
+      "elevator": 11942400,
+      "disinfection": 3206900,
+      "tax": 27943200,
+      "office": 15383100,
+      "vehicle": 2562100,
+      "other": 5428900,
+      "clothing": 505500
+     },
+     "individual": {
+      "heating": 12912900,
+      "hot_water": 10405200,
+      "water": 9883900,
+      "electricity": 24154000
+     },
+     "repair": {
+      "monthly_levy": 23137680,
+      "monthly_spent": 10565970,
+      "balance": 827113300,
+      "rate_percent": 3.15
+     }
+    },
+    "202610": {
+     "common": {
+      "labor": 113476300,
+      "guard": 51753100,
+      "cleaning": 26102200,
+      "elevator": 12277100,
+      "disinfection": 3201600,
+      "tax": 29328600,
+      "office": 16075900,
+      "vehicle": 2711500,
+      "other": 5681500,
+      "clothing": 529100
+     },
+     "individual": {
+      "heating": 26115700,
+      "hot_water": 11476400,
+      "water": 10106200,
+      "electricity": 22977500
+     },
+     "repair": {
+      "monthly_levy": 23067090,
+      "monthly_spent": 14084330,
+      "balance": 781286700,
+      "rate_percent": 3.11
+     }
+    }
+   }
+  },
+  {
+   "kapt_code": "S10006",
+   "kapt_name": "샘플 판교푸르지오(예시)",
+   "aliases": [
+    "판교",
+    "푸르지오",
+    "판교푸르지오"
+   ],
+   "address": "경기도 성남시 분당구 판교동 000(예시)",
+   "road_address": "경기도 성남시 분당구 판교로 000(예시)",
+   "bjd_code": "4113510900",
+   "sido": "경기도",
+   "sigungu": "성남시 분당구",
+   "dong": "판교동",
+   "households": 900,
+   "dong_count": 10,
+   "approval_date": "20090622",
+   "management_type": "위탁관리",
+   "heating_type": "개별난방",
+   "billed_area_m2": 78720.0,
+   "exclusive_area_m2": 61500.0,
+   "total_floor_area_m2": 128000.0,
+   "elevator_count": 20,
+   "parking_underground": 1100,
+   "months": {
+    "202601": {
+     "common": {
+      "labor": 50922500,
+      "guard": 23185400,
+      "cleaning": 11678200,
+      "elevator": 5223000,
+      "disinfection": 1425200,
+      "tax": 12938600,
+      "office": 7093100,
+      "vehicle": 1161800,
+      "other": 2373100,
+      "clothing": 228600
+     },
+     "individual": {
+      "heating": 22576500,
+      "hot_water": 6003900,
+      "water": 8780400,
+      "electricity": 23454000
+     },
+     "repair": {
+      "monthly_levy": 7115710,
+      "monthly_spent": 3473930,
+      "balance": 254062200,
+      "rate_percent": 1.99
+     }
+    },
+    "202602": {
+     "common": {
+      "labor": 51943100,
+      "guard": 22643900,
+      "cleaning": 11319300,
+      "elevator": 5380000,
+      "disinfection": 1369400,
+      "tax": 12949400,
+      "office": 6929900,
+      "vehicle": 1137900,
+      "other": 2502600,
+      "clothing": 230600
+     },
+     "individual": {
+      "heating": 20889900,
+      "hot_water": 5823000,
+      "water": 8939700,
+      "electricity": 22905900
+     },
+     "repair": {
+      "monthly_levy": 7033220,
+      "monthly_spent": 2575060,
+      "balance": 232108000,
+      "rate_percent": 1.89
+     }
+    },
+    "202603": {
+     "common": {
+      "labor": 51733100,
+      "guard": 23550700,
+      "cleaning": 11978700,
+      "elevator": 5131900,
+      "disinfection": 1385000,
+      "tax": 12636500,
+      "office": 6803200,
+      "vehicle": 1148200,
+      "other": 2444600,
+      "clothing": 230100
+     },
+     "individual": {
+      "heating": 16467300,
+      "hot_water": 5161500,
+      "water": 8540100,
+      "electricity": 24086700
+     },
+     "repair": {
+      "monthly_levy": 7116100,
+      "monthly_spent": 4397970,
+      "balance": 258195000,
+      "rate_percent": 1.86
+     }
+    },
+    "202604": {
+     "common": {
+      "labor": 50704600,
+      "guard": 22976800,
+      "cleaning": 11705400,
+      "elevator": 5216300,
+      "disinfection": 1356300,
+      "tax": 12890000,
+      "office": 6885300,
+      "vehicle": 1174400,
+      "other": 2491800,
+      "clothing": 231700
+     },
+     "individual": {
+      "heating": 9256500,
+      "hot_water": 4711500,
+      "water": 8460000,
+      "electricity": 23205600
+     },
+     "repair": {
+      "monthly_levy": 7002670,
+      "monthly_spent": 6240650,
+      "balance": 268998100,
+      "rate_percent": 1.93
+     }
+    },
+    "202605": {
+     "common": {
+      "labor": 51304200,
+      "guard": 23566000,
+      "cleaning": 11343400,
+      "elevator": 5205300,
+      "disinfection": 1373000,
+      "tax": 12902300,
+      "office": 7045300,
+      "vehicle": 1165400,
+      "other": 2360700,
+      "clothing": 224600
+     },
+     "individual": {
+      "heating": 4452300,
+      "hot_water": 4319100,
+      "water": 7864200,
+      "electricity": 22934700
+     },
+     "repair": {
+      "monthly_levy": 7023840,
+      "monthly_spent": 3300150,
+      "balance": 282526300,
+      "rate_percent": 1.97
+     }
+    },
+    "202606": {
+     "common": {
+      "labor": 51663100,
+      "guard": 23294400,
+      "cleaning": 11653400,
+      "elevator": 5135000,
+      "disinfection": 1412700,
+      "tax": 13056400,
+      "office": 7137800,
+      "vehicle": 1142100,
+      "other": 2400900,
+      "clothing": 240300
+     },
+     "individual": {
+      "heating": 2511000,
+      "hot_water": 4056300,
+      "water": 7785900,
+      "electricity": 23307300
+     },
+     "repair": {
+      "monthly_levy": 7096180,
+      "monthly_spent": 3128110,
+      "balance": 294659500,
+      "rate_percent": 1.82
+     }
+    },
+    "202607": {
+     "common": {
+      "labor": 51105700,
+      "guard": 23593500,
+      "cleaning": 11666100,
+      "elevator": 5168400,
+      "disinfection": 1454000,
+      "tax": 13083200,
+      "office": 7099700,
+      "vehicle": 1155600,
+      "other": 2418400,
+      "clothing": 237400
+     },
+     "individual": {
+      "heating": 2218500,
+      "hot_water": 4104000,
+      "water": 7749900,
+      "electricity": 28793700
+     },
+     "repair": {
+      "monthly_levy": 7123480,
+      "monthly_spent": 3347310,
+      "balance": 257171800,
+      "rate_percent": 1.99
+     }
+    },
+    "202608": {
+     "common": {
+      "labor": 52206000,
+      "guard": 23596300,
+      "cleaning": 11410700,
+      "elevator": 5238900,
+      "disinfection": 1419300,
+      "tax": 12424500,
+      "office": 6995500,
+      "vehicle": 1163900,
+      "other": 2453300,
+      "clothing": 227900
+     },
+     "individual": {
+      "heating": 2088000,
+      "hot_water": 3987900,
+      "water": 7793100,
+      "electricity": 28635300
+     },
+     "repair": {
+      "monthly_levy": 7138740,
+      "monthly_spent": 4739440,
+      "balance": 232976600,
+      "rate_percent": 1.88
+     }
+    },
+    "202609": {
+     "common": {
+      "labor": 50531700,
+      "guard": 22478300,
+      "cleaning": 11466400,
+      "elevator": 5217200,
+      "disinfection": 1360800,
+      "tax": 12957500,
+      "office": 6942700,
+      "vehicle": 1143800,
+      "other": 2367700,
+      "clothing": 223000
+     },
+     "individual": {
+      "heating": 2601900,
+      "hot_water": 4082400,
+      "water": 7787700,
+      "electricity": 23178600
+     },
+     "repair": {
+      "monthly_levy": 7098290,
+      "monthly_spent": 4590040,
+      "balance": 216438100,
+      "rate_percent": 1.81
+     }
+    },
+    "202610": {
+     "common": {
+      "labor": 49927700,
+      "guard": 22961400,
+      "cleaning": 11556500,
+      "elevator": 5144900,
+      "disinfection": 1414500,
+      "tax": 12752100,
+      "office": 7177600,
+      "vehicle": 1152400,
+      "other": 2423800,
+      "clothing": 238500
+     },
+     "individual": {
+      "heating": 4987800,
+      "hot_water": 4417200,
+      "water": 8022600,
+      "electricity": 23799600
+     },
+     "repair": {
+      "monthly_levy": 7089110,
+      "monthly_spent": 4329290,
+      "balance": 286933700,
+      "rate_percent": 1.91
+     }
+    }
+   }
+  }
+ ]
+}

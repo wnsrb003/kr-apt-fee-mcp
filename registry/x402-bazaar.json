@@ -1,0 +1,58 @@
+{
+  "$comment": "x402 Bazaar / 402-index style discovery metadata. Fill payTo with the Base wallet before publishing. USDC on Base: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (6 decimals).",
+  "x402Version": 1,
+  "resources": [
+    {
+      "resource": "https://kr-apt-fee-mcp.mcpize.run/mcp",
+      "type": "mcp",
+      "name": "kr-apt-fee-mcp",
+      "title": "Korean Apartment Fee Checker",
+      "description": "K-apt 단지별 공용관리비·개별사용료·장기수선충당금, ㎡당·세대당 단가, 단지 간 비교 and the 장기수선충당금 refund a tenant can claim at move-out.",
+      "tags": ["korea", "apartment", "maintenance-fee", "k-apt", "real-estate", "장기수선충당금"],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "base",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x0000000000000000000000000000000000000000",
+          "maxAmountRequired": "10000",
+          "description": "search_apartment_complex / get_apt_maintenance_fee / calculate_long_term_repair_refund / compare_apt_maintenance_fees / get_fee_item_glossary — $0.01 per call"
+        }
+      ],
+      "tools": [
+        {
+          "name": "search_apartment_complex",
+          "price_usdc": "0.005",
+          "description": "단지명·지역으로 K-apt 단지코드 검색 / find a K-apt complex code"
+        },
+        {
+          "name": "get_apt_maintenance_fee",
+          "price_usdc": "0.01",
+          "description": "월별 공용관리비·개별사용료·장기수선충당금, ㎡당·세대당 / monthly fee breakdown"
+        },
+        {
+          "name": "calculate_long_term_repair_refund",
+          "price_usdc": "0.01",
+          "description": "퇴거 시 장기수선충당금 정산액 / repair-reserve refund at move-out"
+        },
+        {
+          "name": "compare_apt_maintenance_fees",
+          "price_usdc": "0.01",
+          "description": "단지·계절 비교 / compare complexes or seasons"
+        },
+        {
+          "name": "get_fee_item_glossary",
+          "price_usdc": "0.002",
+          "description": "관리비 항목 사전 / fee-item glossary"
+        }
+      ],
+      "outputSchema": {
+        "verdict": "found | not_found | ok | partial | needs_input | unavailable",
+        "data_mode": "live | sample | mixed | unavailable | calculation",
+        "result": "common_cost / individual_use / repair_reserve items, per_m2, per_household, comparison, settlement",
+        "warnings": "sample-data and derivation caveats in Korean and English"
+      },
+      "contact": "https://github.com/wnsrb003/kr-apt-fee-mcp"
+    }
+  ]
+}

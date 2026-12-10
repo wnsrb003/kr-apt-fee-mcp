@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "kr-apt-fee": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/absolute/path/to/kr-apt-fee-mcp",
+        "python",
+        "-m",
+        "kr_apt_fee_mcp.server"
+      ],
+      "env": {
+        "KAFMCP_TRANSPORT": "stdio",
+        "KR_APT_DATA_MODE": "auto",
+        "DATA_GO_KR_API_KEY": "your_data_go_kr_key_optional"
+      }
+    }
+  }
+}

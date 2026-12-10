@@ -1,0 +1,49 @@
+# mcpize.yaml — MCPize deployment configuration
+# Docs: https://mcpize.com/developers/publish-mcp-server
+version: 1
+name: kr-apt-fee-mcp
+description: |
+  Answer Korean apartment (아파트) management-fee questions before an agent guesses:
+  K-apt 단지 검색, 공용관리비·개별사용료·장기수선충당금 월별 항목, ㎡당·세대당 단가,
+  단지 간 비교(중위값 대비 지수), and the 장기수선충당금 a tenant can claim back at
+  move-out (일할 정산 + 법적 근거 + 체크리스트).
+
+runtime: python
+entry: src/kr_apt_fee_mcp/server.py
+
+build:
+  install: uv sync --frozen --no-dev
+
+startCommand:
+  type: http
+  command: .venv/bin/python -m kr_apt_fee_mcp.server
+
+# The only secret the service needs. It stays optional: without an approved key the
+# server answers from a bundled synthetic dataset and marks data_mode="sample".
+secrets:
+  - name: DATA_GO_KR_API_KEY
+    required: false
+    description: >-
+      공공데이터포털 인증키. 승인 대상 5개 데이터셋(15057332 단지 목록 · 15058453 기본정보 ·
+      15057937 공용관리비 · 15059469 개별사용료 · 15059160 장기수선충당금, 모두 무료·자동승인).
+      키가 없거나 승인 전이면 내장 샘플 데이터로 답하고 data_mode="sample"로 표시합니다.
+
+# x402 pay-per-call pricing is configured in the MCPize dashboard (Payments tab).
+# The dashboard is the source of truth; this block mirrors it once a wallet exists.
+#
+# pricing:
+#   protocol: x402
+#   network: base           # base-sepolia for a free testnet rehearsal
+#   recipient: "0x…"        # Base wallet you control (EIP-55 checksummed)
+#   asset: usdc
+#   tools:
+#     - name: search_apartment_complex
+#       price: "0.005"
+#     - name: get_apt_maintenance_fee
+#       price: "0.01"
+#     - name: calculate_long_term_repair_refund
+#       price: "0.01"
+#     - name: compare_apt_maintenance_fees
+#       price: "0.01"
+#     - name: get_fee_item_glossary
+#       price: "0.002"

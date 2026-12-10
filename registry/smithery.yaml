@@ -1,0 +1,45 @@
+# Smithery project config for the hosted (remote) server.
+# Only `name`, `target`, `runtime`/`remote` and `startCommand` are interpreted;
+# display name, icon and tags are edited in the Smithery web panel.
+version: 1
+
+name: kr-apt-fee-mcp
+displayName: Korean Apartment Fee Checker
+description: >-
+  Korean apartment management fees in one call: K-apt 단지 검색, 공용관리비·개별사용료·
+  장기수선충당금 monthly items, ₩/㎡ and per-household figures, complex comparison and the
+  장기수선충당금 a tenant can claim back at move-out.
+homepage: https://github.com/wnsrb003/kr-apt-fee-mcp
+icon: https://raw.githubusercontent.com/wnsrb003/kr-apt-fee-mcp/main/assets/icon.png
+
+runtime: remote
+
+remote:
+  transport: streamable-http
+  url: https://kr-apt-fee-mcp.mcpize.run/mcp
+
+auth:
+  type: none
+
+categories:
+  - real-estate
+  - data-analytics
+
+keywords:
+  - korea
+  - apartment
+  - maintenance-fee
+  - 관리비
+  - k-apt
+  - 장기수선충당금
+  - lease
+  - real-estate
+
+features:
+  tools: true
+  resources: false
+  prompts: false
+
+maintainer:
+  name: nunu
+  url: https://github.com/wnsrb003
