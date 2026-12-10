@@ -38,6 +38,10 @@ from .http import HttpClient, UpstreamError
 
 log = logging.getLogger(__name__)
 
+#: Pause between list pages. One page is ~0.3s of latency, so this keeps a
+#: 개발계정 key under the gateway's per-second quota (see ``_get_parsed_polite``).
+PAGE_PAUSE_SECONDS = 0.08
+
 
 # --------------------------------------------------------------------------- specs
 @dataclass(frozen=True)
@@ -559,6 +563,26 @@ class KaptClient:
         self.cache.set(key, parsed, self.settings.cache_ttl_seconds)
         return parsed
 
+    async def _get_parsed_polite(
+        self, url: str, params: dict[str, Any], source: str, attempts: int = 3
+    ) -> dict[str, Any]:
+        """``_get_parsed`` with backoff for data.go.kr's per-second limit (code 23).
+
+        A 개발계정 key tolerates only a few calls per second, so a burst of parallel
+        page requests is rejected even though the same calls succeed one at a time.
+        """
+        delay = 0.6
+        for attempt in range(1, attempts + 1):
+            try:
+                return await self._get_parsed(url, params, source)
+            except UpstreamError as exc:
+                if exc.code != "23" or attempt == attempts:
+                    raise
+                log.info("%s rate limited (code 23); retrying page in %.1fs", source, delay)
+                await asyncio.sleep(delay)
+                delay *= 2
+        raise AssertionError("unreachable")
+
     async def _cached_call(self, url: str, params: dict[str, Any], source: str) -> list[dict[str, Any]]:
         return (await self._get_parsed(url, params, source))["items"]
 
@@ -571,11 +595,15 @@ class KaptClient:
         max_pages: int = 12,
         page_size: int = 100,
     ) -> tuple[list[dict[str, Any]], SourceStatus, int]:
-        """List complexes, one page at a time, then the rest concurrently.
+        """List complexes one page at a time.
 
         data.go.kr pages are the only way to browse 22k complexes; ``numOfRows`` is
         kept at 100 because larger values are capped by the gateway for some
         datasets, which would silently skip rows on page 2.
+
+        Pages are fetched sequentially with a short pause: firing them together
+        trips the gateway's per-second quota (returnReasonCode 23) on a 개발계정 key,
+        which used to send the whole search to the synthetic sample fallback.
         """
         url = LIST_OPS.get(kind, LIST_OPS["total"])
         param_name = {"sido": "sidoCode", "sigungu": "sigunguCode", "legaldong": "bjdCode", "roadname": "roadCode"}.get(
@@ -593,13 +621,10 @@ class KaptClient:
         rows: list[dict[str, Any]] = list(first["items"])
         if total and total > len(rows):
             wanted = min(max_pages, (total + page_size - 1) // page_size)
-            pages = list(range(2, wanted + 1))
-            if pages:
-                batches = await asyncio.gather(
-                    *(self._get_parsed(url, params_for(page), "apartment_list") for page in pages)
-                )
-                for batch in batches:
-                    rows.extend(batch["items"])
+            for page in range(2, wanted + 1):
+                batch = await self._get_parsed_polite(url, params_for(page), "apartment_list")
+                rows.extend(batch["items"])
+                await asyncio.sleep(PAGE_PAUSE_SECONDS)
         status = SourceStatus(
             "apartment_list", "live", endpoint=url, rows=len(rows), operations_ok=1, operations_failed=0
         )
