@@ -5,7 +5,7 @@
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**Run it in one click (no install):** <https://mcpize.com/mcp/kr-apt-fee-mcp> — hosted on MCPize, free tier included.
+**Run it hosted with no install:** <https://mcpize.com/mcp/kr-apt-fee-mcp> (MCPize handles auth and billing) — or use the public endpoint below, which needs no account.
 
 Public Streamable-HTTP endpoint (no key needed to try, free Render instance — first call after 15 min idle takes ~1 min to wake):
 
