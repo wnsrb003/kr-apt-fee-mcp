@@ -1,5 +1,35 @@
 # 🏢 kr-apt-fee-mcp — Korean apartment management fees for AI agents
 
+[![Glama score](https://glama.ai/mcp/servers/wnsrb003/kr-apt-fee-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wnsrb003/kr-apt-fee-mcp)
+[![MCPize](https://img.shields.io/badge/MCPize-hosted%20%C2%B7%20free%20tier-6e56cf)](https://mcpize.com/mcp/kr-apt-fee-mcp)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+**Run it in one click (no install):** <https://mcpize.com/mcp/kr-apt-fee-mcp> — hosted on MCPize, free tier included.
+
+Public Streamable-HTTP endpoint (no key needed to try, free Render instance — first call after 15 min idle takes ~1 min to wake):
+
+```bash
+claude mcp add --transport http --scope user kr-apt-fee https://kr-apt-fee-mcp.onrender.com/mcp
+```
+
+Claude Desktop / Cursor (stdio, local):
+
+```json
+{
+  "mcpServers": {
+    "kr-apt-fee": {
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/kr-apt-fee-mcp", "python", "-m", "kr_apt_fee_mcp.server"],
+      "env": {"KAFMCP_TRANSPORT": "stdio", "DATA_GO_KR_API_KEY": "…"}
+    }
+  }
+}
+```
+
+- Browse the tools and the quality score on [Glama](https://glama.ai/mcp/servers/wnsrb003/kr-apt-fee-mcp), or test the tools online with [MCP Inspector](https://glama.ai/mcp/inspector).
+- Full local setup: [§4 Run it](#4-run-it) · live K-apt data key: [§5 Getting live data](#5-getting-live-data-5분-무료자동승인).
+
 An MCP server that answers the questions Korean renters, buyers and residents actually type:
 
 > "은마아파트 관리비 ㎡당 얼마야? 주변보다 비싸?"
